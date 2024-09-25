@@ -23,4 +23,4 @@ By letting professionals handle your IT management, you can concentrate on what 
 
 With [cloud management services](https://www.sygitech.com/cloud-management.html), SMEs can future-proof their operations, leverage the latest technologies, and foster collaboration among teams, no matter where they are located.
 
-Want more details? Check out the full blog here: [Benefits of Managed Cloud Services for Small and Medium Enterprises](https://sygitech.medium.com/benefits-of-managed-cloud-services-for-small-and-medium-enterprises-a2bd5293bc8e).
+Want more details? Check out the full blog here: [Benefits of Managed Cloud Services for Small and Medium Enterprises](https://sygitech.medium.com/benefits-of-managed-cloud-services-for-small-and-medium-enterprises-a2bd5293bc8e)
