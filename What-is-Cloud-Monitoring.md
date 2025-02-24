@@ -14,7 +14,7 @@ With more companies relying on cloud services, keeping everything secure, effici
 * Datadog – Uses AI to analyze and improve cloud performance.
 * New Relic – Helps track application and infrastructure health.
 
-At the end of the day, cloud monitoring is all about staying ahead of problems, not reacting to them. Whether you use advanced tools or [https://www.sygitech.com/](managed cloud services), keeping your cloud environment secure and optimized is the key to long-term success.
+At the end of the day, cloud monitoring is all about staying ahead of problems, not reacting to them. Whether you use advanced tools or [managed cloud services](https://www.sygitech.com/), keeping your cloud environment secure and optimized is the key to long-term success.
 
 How does your team handle cloud monitoring? Let’s discuss in the comments! 
 
